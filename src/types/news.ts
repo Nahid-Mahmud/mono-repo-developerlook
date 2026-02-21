@@ -47,4 +47,13 @@ export interface GetNewsParams {
   searchTerm?: string;
   page?: number;
   limit?: number;
+
+  // additional filters supported by backend
+  startDate?: string; // ISO date string
+  endDate?: string; // ISO date string
+  author?: string;
+  language?: string;
+  country?: string;
+  category?: string; // comma-separated list
+  datatype?: string;
 }
